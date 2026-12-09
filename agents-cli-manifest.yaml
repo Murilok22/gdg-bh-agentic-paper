@@ -17,6 +17,6 @@ create_params:
   agent_guidance_filename: GEMINI.md
   agent_runtime:
     identity_default: agent_identity    
-    staging_bucket: "agentic-paper-review-staging"
+    staging_bucket: "gdp-event-itaxj2-agentic-review-staging"
   cloud_run:
     identity_default: agent_identity

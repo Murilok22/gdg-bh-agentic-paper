@@ -5,5 +5,12 @@
   "language": "python",
   "agent_directory": "agents/single_reviewer",
   "app_name": "single_reviewer",
-  "deployment_timestamp": "2026-11-18T22:43:28.925480+00:00"
+  "deployment_timestamp": "2026-11-18T22:43:28.925480+00:00",
+  "pending_operation": {
+    "operation_name": "projects/136583010155/locations/us-east1/reasoningEngines/758987379095633920/operations/1024404022842359808",
+    "project": "gdp-event-itaxj2",
+    "location": "us-east1",
+    "deployment_target": "agent_runtime",
+    "started_at": "2026-12-09T00:36:19.295204+00:00"
+  }
 }
